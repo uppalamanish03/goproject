@@ -1,0 +1,125 @@
+/* Grid container */
+.teams-grid {
+    display: grid ;
+    border-radius: 4px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Adjusted for better responsiveness */
+    gap: 40px; /* Increased space between cards */
+    padding: 50px;
+    background: whitesmoke !important ; /* Slightly brighter background */
+  }
+  
+
+  
+  /* Team card */
+  .team-card {
+    
+    position: relative;
+    width: 100%; /* Automatically adjusts to grid layout */
+    background: #fff;
+    border:  transparent; /* Subtle border color */
+    border-radius: 15px; /* Increased rounding for a modern look */
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .team-card:hover {
+    transform: scale(1.05); /* Slight zoom effect */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Enhanced shadow on hover */
+  }
+  
+  /* Image container */
+  .image-container {
+    position: relative;
+    width: 100%;
+    height: 160px; /* Increased height for better image display */
+    overflow: hidden;
+    border-bottom: 2px solid #ccc; /* Adds separation between the image and the text */
+  }
+  
+  /* Team image */
+  .team-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.5s ease-in-out;
+    opacity: 1;
+  }
+  
+  /* Trophy image */
+  .trophy-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity .5s ease-in;
+    opacity: 0;
+  }
+  
+  /* Show trophy image on hover */
+  .team-card:hover .team-image {
+    opacity: 0;
+  }
+  
+  .team-card:hover .trophy-image {
+    opacity: 1;
+  }
+  
+  /* Team name */
+  /* Team name */
+.team-name {
+    margin: 15px 0 8px;
+    font-size: 16px; /* Reduced font size */
+    font-weight: bold;
+    color: #333;
+    text-transform: capitalize; /* Consistent text casing */
+    white-space: nowrap; /* Prevents wrapping to the next line */
+    overflow: hidden; /* Ensures no overflow beyond the card width */
+    text-overflow: ellipsis; /* Adds "..." if the name is too long */
+  }
+  
+  .team-card:hover .team-name {
+    color: #0056b3; /* Highlight team name on hover */
+  }
+  
+  /* Trophy years */
+  .trophy-years {
+    font-size: 16px;
+    color: #555; /* Slightly darker for better readability */
+    margin: 5px 0 10px;
+    opacity: 0; /* Hidden by default */
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+    transform: translateY(10px); /* Move text slightly down */
+  }
+  
+  .team-card:hover .trophy-years {
+    opacity: 1;
+    transform: translateY(0); /* Move text to its original position on hover */
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .teams-grid {
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* Smaller cards on small screens */
+      gap: 20px; /* Reduced spacing for smaller screens */
+    }
+  
+    .image-container {
+      height: 140px; /* Adjusted height for smaller cards */
+    }
+  
+    .team-name {
+      font-size: 18px; /* Adjusted font size for smaller screens */
+    }
+  
+    .trophy-years {
+      font-size: 14px;
+    }
+  }
+  

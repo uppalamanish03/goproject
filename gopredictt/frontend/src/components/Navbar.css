@@ -1,0 +1,94 @@
+/* General Navbar Styling */
+.navbar-nav {
+  display: flex;
+  gap: 15px; /* Spacing between navbar items */
+  transition: all 0.5s ease; /* Smooth animation for navbar elements */
+  flex-wrap: nowrap; /* Prevent navbar items from wrapping into two rows */
+  align-items: center;
+  justify-content: space-evenly; /* Even spacing between items */
+  width: 100%; /* Ensures navbar takes full width */
+}
+.navbar-toggler{
+  background-color: transparent !important;
+
+}
+
+.navbar-toggler-icon{
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") ;
+}
+.navbar-toggler:focus{
+  border-color: rgb(0, 0, 0) !important;
+}
+.navbar {
+  --bs-navbar-toggler-focus-width: 0px;  /* Example width */
+  --bs-navbar-toggler-border-color: rgb(255 255 255 / 15%);
+}
+
+/* Navbar Link Styling */
+.navbar-nav .nav-link {
+  color: #ffffff !important; /* Updated color to white */
+  font-size: 1rem; /* Ensure consistent font size */
+  transition: color 0.3s ease; /* Smooth color transition on hover */
+  text-decoration: none; /* Remove underline */
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffcccb !important; /* Light coral hover color */
+}
+
+.navbar-nav .nav-link.active {
+  text-decoration: underline orange;
+  /* Highlight active link in green */
+  font-weight: bold;
+}
+
+/* Navbar Brand Styling */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f8f9fa;
+  text-decoration: none; /* Remove underline */
+}
+
+.navbar-brand:hover {
+  color: #adb5bd; /* Lighter shade on hover */
+}
+
+/* Login Button */
+#LoginButton {
+  border: 1px solid #fff; /* White border for button */
+  color: white; /* White text */
+  padding: 5px 15px;
+  background: transparent; /* Transparent background */
+  transition: all 0.3s ease; /* Smooth transition for hover effects */
+  border-radius: 5px;
+}
+
+#LoginButton:hover {
+  background-color: #495057; /* Darker background on hover */
+  color: #ffffff; /* Ensure text remains white */
+}
+ 
+#LoginButton #button {
+  color: #ffffff; /* Ensure link inside button is white */
+  text-decoration: none;
+}
+
+#LoginButton #button:hover {
+  color: #00ff7f; /* Green color for link text on hover */
+  text-decoration: none;
+  opacity: 1 !important; /* Ensure link remains visible */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .navbar-nav {
+    gap: 10px; /* Reduce gap for smaller screens */
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+  }
+
+  #LoginButton {
+    width: 100%; /* Make button full-width on smaller screens */
+    text-align: center;
+  }
+}

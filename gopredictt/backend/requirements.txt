@@ -1,0 +1,8 @@
+fastapi
+uvicorn[jinja]
+pandas
+numpy
+scikit-learn
+joblib
+python-dotenv
+xgboost

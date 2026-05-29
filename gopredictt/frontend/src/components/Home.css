@@ -1,0 +1,10 @@
+.hero {
+    display: flex; /* Use flexbox for alignment */
+    flex-direction: column; /* Stack children vertically */
+    align-items: center; /* Center horizontally */
+    justify-content: center; /* Center vertically */
+    height: 50vh; /* Full viewport height */
+    text-align: center; /* Center text */
+    border-radius: 8px;
+  }
+  

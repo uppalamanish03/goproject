@@ -1,0 +1,280 @@
+/* General Section Styling */
+.section {
+    display: grid;
+    border-radius: 4px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Responsive card layout */
+    gap: 20px; /* Space between cards */
+    padding: 20px;
+    background: whitesmoke; /* Subtle background color */
+    margin: 20px 0; /* Space around sections */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Light shadow for sections */
+    border-radius: 8px;
+  }
+  
+  /* Team Container Styling */
+  .team-container {
+    display: flex;
+    flex-direction: column;
+   
+    padding: 20px;
+    background: linear-gradient(to bottom, #ffffff, #f9f9f9); /* Subtle gradient background */
+  }
+  
+  /* Team Heading Section */
+  .heading {
+    position: sticky !important;
+    top: 100px;
+    border-radius: 4px;
+    width:100%;
+    z-index: 100 !important;
+    display: flex;
+    margin-bottom: 20px;
+    margin-top: auto;
+  }
+  .heading .year-dropdown .dropdown-menu {
+    position: absolute;
+    top: 100%; /* Position below the dropdown button */
+    left: 0;
+    background: #fff; /* White background for dropdown */
+    border: 1px solid #ddd; /* Light border for separation */
+    border-radius: 4px; /* Rounded corners */
+    display: none; /* Initially hidden */
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    z-index: 1000; /* Ensure dropdown is above other elements */
+    animation: fadeIn 0.3s ease; /* Smooth fade-in effect */
+
+    max-height: 200px; /* Limit height to make it scrollable */
+    overflow-y: auto; /* Enable vertical scrolling */
+}
+.heading .year-dropdown .dropdown-menu::-webkit-scrollbar {
+  width: 8px; /* Width of the scrollbar */
+}
+
+.heading .year-dropdown .dropdown-menu::-webkit-scrollbar-thumb {
+  background: #ccc; /* Scrollbar color */
+  border-radius: 4px; /* Rounded corners for the scrollbar thumb */
+}
+
+.heading .year-dropdown .dropdown-menu::-webkit-scrollbar-thumb:hover {
+  background: #aaa; /* Darker color on hover */
+}
+
+/* Dropdown Items */
+.heading .year-dropdown .dropdown-menu li {
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #333; /* Text color */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.heading .year-dropdown .dropdown-menu li:hover {
+  background: #f7f7f7; /* Highlight option on hover */
+  color: #000; /* Slightly darker text */
+}
+
+.heading .year-dropdown .dropdown-menu li.active {
+  background: #e6e6e6; /* Highlight the selected item */
+  font-weight: bold; /* Emphasize the active option */
+}
+
+/* Show Dropdown Menu */
+.heading .year-dropdown:hover .dropdown-menu {
+  display: block; /* Display dropdown on hover */
+}
+  
+  .heading .teamname {
+    font-size: 2rem;
+    color: #333;
+    margin: 10px 0;
+    margin-left: 1%;
+    font-family:    Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+  }
+  
+  .heading .year-dropdown {
+    margin-left: auto;
+    margin-bottom: 20px;
+  }
+  
+  .heading .year-dropdown label {
+    font-size: 1.2rem;
+    margin-right: 10px;
+    color: #555;
+  }
+  
+  .heading .year-dropdown select {
+    font-size: 1rem;
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  /* Card Styling */
+  .card-deck {
+    display: flex;
+    flex-wrap: wrap;
+    
+    gap: 20px;
+  }
+  .card {
+    width: 280px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  .image-box {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+  }
+  
+  .image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: filter 0.5s ease-in-out;
+  }
+  
+  .card:hover .image-box img {
+    filter: grayscale(1) brightness(0.4);
+  }
+  
+  .stats {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+  }
+  
+  .card:hover .stats {
+    opacity: 1;
+  }
+  
+  .card-body {
+    padding: 10px;
+  }
+  
+  .card-title {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #444;
+  }
+  
+  /* Wicketkeepers Section Specific Styling */
+ 
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .card {
+      width: 100%;
+    }
+  }
+  /* Dropdown Container */
+.year-dropdown {
+    position: relative;
+    margin-top: auto;
+    display: inline-block;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Dropdown Button */
+  .dropdown-button {
+    padding: px 15px;
+    background: #f0f0f0;
+    
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .dropdown-button:hover {
+    background: #e0e0e0; /* Slight hover effect */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Shadow on hover */
+  }
+  
+  /* Dropdown Menu */
+  .dropdown-menu {
+    position: absolute;
+    top: 100%; /* Position below the button */
+    left: 0;
+    background: #fff; /* White background for dropdown */
+    border: 1px solid #ddd; /* Light border for separation */
+    border-radius: 4px; /* Rounded corners */
+    display: none; /* Initially hidden */
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    z-index: 1000; /* Ensure dropdown is above other elements */
+    animation: fadeIn 0.3s ease; /* Smooth fade-in effect */
+  }
+  
+  .dropdown-menu li {
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #333; /* Text color */
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .dropdown-menu li:hover {
+    background: #f7f7f7; /* Highlight option on hover */
+    color: #000; /* Slightly darker text */
+  }
+  
+  .dropdown-menu li.active {
+    background: #e6e6e6; /* Highlight the selected item */
+    font-weight: bold; /* Emphasize the active option */
+  }
+  
+  /* Show Dropdown on Hover */
+  .year-dropdown:hover .dropdown-menu {
+    display: block; /* Show dropdown menu */
+  }
+  
+  /* Optional Animation for Dropdown */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px); /* Start slightly above */
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0); /* End in place */
+    }
+  }
+  @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px); /* Start slightly above */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /* End in place */
+    }
+}
+  

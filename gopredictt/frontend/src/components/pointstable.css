@@ -1,0 +1,68 @@
+/* Container for the entire display */
+.image-display-container {
+  text-align: center; /* Center all content */
+  margin: 20px;
+}
+
+/* Container for the dropdown and associated text */
+.dropdown-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Dropdown styling for season selection */
+.year-dropdown {
+  font-size: 1rem;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  width: 200px; /* Specific width for consistent appearance */
+}
+
+/* Container for displaying winner and runner-up results */
+.results-container {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Styling for each result item (winner and runner-up) */
+.result-item {
+  font-size: 1.2rem;
+  margin: 0 10px;
+}
+
+/* Image container with scrolling */
+.image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+  width: 100%; /* Full width of its parent */
+  min-height: min-content; /* Maximum height based on viewport height */
+  overflow: auto ; /* Enables scrolling */
+}
+
+.image-container img {
+  max-width: 100%; /* Ensures image is not wider than its container */
+  height: max-content !important; /* Ensures proper height without distortion */
+  object-fit: fill; /* Image will be scaled to fit within container */
+}
+.image-display-container{
+  max-height: fit-content;
+  overflow:auto !important;
+  overflow-x: hidden !important;
+}
+
+/* Styling for additional text under the dropdown */
+.year-text {
+  margin-top: 5px;
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #000000;
+  font-weight: bold;
+}
